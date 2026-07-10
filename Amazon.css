@@ -206,6 +206,7 @@ ul a:hover{
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 20px;
 }
 .foot-panel3 .logo{
     background-image: url("/Images/amzn_logo2.jpg");
